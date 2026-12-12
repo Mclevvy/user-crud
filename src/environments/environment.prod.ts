@@ -1,5 +1,6 @@
 export const firebaseConfig = {
-  apiKey: 'AIzaSyDqk82VoIDkiHF4I8luhUobCMXJposzfPs',
+  // Firebase web API key removed for security; inject your rotated key before deploying (see README)
+  apiKey: '',
   authDomain: 'montoyaact4.firebaseapp.com',
   projectId: 'montoyaact4',
   storageBucket: 'montoyaact4.firebasestorage.app',

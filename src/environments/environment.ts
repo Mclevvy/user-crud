@@ -8,7 +8,8 @@ import { getAnalytics } from 'firebase/analytics';
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 export const firebaseConfig = {
-  apiKey: 'AIzaSyDqk82VoIDkiHF4I8luhUobCMXJposzfPs',
+  // Firebase web API key removed for security; inject your rotated key before deploying (see README)
+  apiKey: '',
   authDomain: 'montoyaact4.firebaseapp.com',
   projectId: 'montoyaact4',
   storageBucket: 'montoyaact4.firebasestorage.app',
@@ -24,4 +25,5 @@ export const environment = {
 
 // Initialize Firebase
 export const app = initializeApp(firebaseConfig);
-export const analytics = getAnalytics(app);
+// Analytics needs a real API key; skip init when the key is injected only at deploy time.
+export const analytics = firebaseConfig.apiKey ? getAnalytics(app) : undefined;
